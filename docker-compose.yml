@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "2800:2800"
+    restart: unless-stopped
